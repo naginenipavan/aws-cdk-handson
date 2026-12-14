@@ -1,0 +1,3 @@
+pytest
+databricks-sdk
+boto3

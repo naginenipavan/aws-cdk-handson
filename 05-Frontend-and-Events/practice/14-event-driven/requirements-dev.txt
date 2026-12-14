@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=8
+cfn-lint>=1.0
+mimesis>=12
+boto3>=1.34

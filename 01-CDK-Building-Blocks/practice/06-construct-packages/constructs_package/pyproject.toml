@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "org-s3"
+version = "0.1.0"          # semantic versioning: MAJOR.MINOR.PATCH
+description = "S3 bucket construct with organisation defaults"
+requires-python = ">=3.9"
+dependencies = [
+  "aws-cdk-lib>=2.200.0,<3.0.0",
+  "constructs>=10.0.0,<11.0.0",
+]
+
+[tool.setuptools]
+packages = ["org_s3"]

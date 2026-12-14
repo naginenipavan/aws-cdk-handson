@@ -1,0 +1,2 @@
+-e ../constructs_package
+aws-cdk-lib>=2.200.0,<3.0.0

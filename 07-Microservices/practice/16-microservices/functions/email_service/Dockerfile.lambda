@@ -1,0 +1,4 @@
+# PLACEHOLDER. The book's real image installs the service code and its dependencies.
+FROM public.ecr.aws/lambda/python:3.13
+COPY code/ ${LAMBDA_TASK_ROOT}/code/
+CMD ["code.api_handler.handler"]

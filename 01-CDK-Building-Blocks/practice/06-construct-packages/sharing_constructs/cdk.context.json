@@ -1,0 +1,3 @@
+{
+  "ssm:account=111111111111:parameterName=/org-platform/access-logs/bucket/arn:region=us-east-1": "arn:aws:s3:::org-access-logs-example"
+}

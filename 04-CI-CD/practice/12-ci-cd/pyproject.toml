@@ -1,0 +1,29 @@
+[tool.poetry]
+name = "ch-implementing-cicd"
+version = "0.1.0"
+description = "S3 bucket stack deployed by the GitHub Actions pipeline"
+authors = ["Practice <practice@example.com>"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.14"
+aws-cdk-lib = ">=2.150.0,<3"
+constructs = ">=10.0.0,<11"
+
+[tool.poetry.group.test.dependencies]
+pytest = ">=8"
+coverage = ">=7"
+
+[tool.poetry.group.lint.dependencies]
+pre-commit = ">=3.7"
+
+[tool.poetry.group.checkov.dependencies]
+checkov = ">=3.2"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["poetry-core>=1.9.0"]
+build-backend = "poetry.core.masonry.api"

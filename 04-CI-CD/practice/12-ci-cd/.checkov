@@ -1,0 +1,5 @@
+# Checkov settings: scan only the synthesized CDK templates
+framework:
+  - cloudformation
+directory:
+  - cdk.out

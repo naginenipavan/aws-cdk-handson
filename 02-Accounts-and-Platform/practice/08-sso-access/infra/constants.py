@@ -1,0 +1,13 @@
+"""Values copied from the Identity Center console. Placeholders here: use your own."""
+
+# Account IDs (12 digits). Placeholders.
+MANAGEMENT_ACCOUNT_ID = "111111111111"
+PRODUCTION_ACCOUNT_ID = "222222222222"
+STAGING_ACCOUNT_ID = "333333333333"
+SANDBOX_ACCOUNT_ID = "444444444444"
+
+# Identity Center instance ARN and group IDs (created in the console; CDK cannot create them)
+SSO_INSTANCE_ARN = "arn:aws:sso:::instance/ssoins-0000000000000000"
+ENGINEERS_GROUP_ID = "00000000-0000-0000-0000-000000000001"
+ADMINISTRATORS_GROUP_ID = "00000000-0000-0000-0000-000000000002"
+FINANCE_GROUP_ID = "00000000-0000-0000-0000-000000000003"

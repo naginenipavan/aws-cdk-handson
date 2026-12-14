@@ -1,0 +1,7 @@
+# Minimal lint config for the practice. The book's own config is not shown in the chapter.
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.6.9
+    hooks:
+      - id: ruff
+      - id: ruff-format
